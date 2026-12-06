@@ -151,4 +151,4 @@ A felhasználói történetek a `docs/user-stories.md` fájlban szerepelnek.
 
 ## Készítő
 
-[Név] – egyéni Java OOP projektmunka, Programozás 2.
+Szuchovszky Áron – egyéni Java OOP projektmunka, Programozás 2.
